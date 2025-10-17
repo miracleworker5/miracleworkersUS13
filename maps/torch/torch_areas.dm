@@ -1132,6 +1132,37 @@
 	name = "\improper Fourth Deck Security Checkpoint"
 	icon_state = "checkpoint"
 
+// Cybersecurity Office
+/area/security/cybersecurity
+	name = "\improper Cybersecurity Office"
+	icon_state = "security"
+	color = "#FFA500"
+	base_turf = /turf/simulated/floor/reinforced
+	requires_power = 1
+	dynamic_lighting = 1
+	area_flags = AREA_FLAG_RAD_SHIELDED | AREA_FLAG_ION_SHIELDED
+	req_access = list(access_security)
+
+/area/security/cybersecurity/main
+	name = "\improper Cybersecurity Office - Main"
+	req_access = list(access_security)
+
+/area/security/cybersecurity/server_room
+	name = "\improper Cybersecurity Office - Server Room"
+	req_access = list(access_security)
+
+/area/security/cybersecurity/monitoring
+	name = "\improper Cybersecurity Office - Monitoring Room"
+	req_access = list(access_security)
+
+/area/security/cybersecurity/forensics
+	name = "\improper Cybersecurity Office - Digital Forensics"
+	req_access = list(access_security)
+
+/area/security/cybersecurity/break_room
+	name = "\improper Cybersecurity Office - Break Room"
+	req_access = list(access_security)
+
 // Medbay
 
 /area/medical/equipstorage
@@ -1488,10 +1519,6 @@
 /area/holodeck/source_snowfield
 	name = "\improper Holodeck - Snow Field"
 	sound_env = FOREST
-
-/area/holodeck/source_desert
-	name = "\improper Holodeck - Desert"
-	sound_env = PLAIN
 
 /area/holodeck/source_space
 	name = "\improper Holodeck - Space"
